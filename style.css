@@ -1,0 +1,42 @@
+.myimg {
+    height: 600px;
+    object-fit: cover;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+.titlecontainer {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border: 5px solid darkcyan;
+    text-align: center;
+    background-color: lavenderblush;
+}
+.profimg {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.mecontainer {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+    padding: 20px;
+}
+.skillsheader {
+   font-size: 40px;
+   font-family: 'Arial', sans-serif;
+   color: blueviolet
+}
+.skillscontainer {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 20px;
+}
+.contactcontainer {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    text-align: center;
+}
